@@ -289,6 +289,17 @@ footer {
   color: var(--muted); font-size: 0.85rem;
 }
 
+footer .footer-console {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 16px; height: 16px;
+  margin-right: 0.1rem;
+  vertical-align: -3px;
+  color: var(--muted);
+}
+footer .footer-console svg { display: block; width: 16px; height: 16px; flex: none; }
+footer .footer-console:hover,
+footer .footer-console:focus-visible { color: var(--ink); }
+
 @media (max-width: 860px) {
   .hero-inner { align-items: flex-end; text-align: right; }
   .hero-bg { object-position: 22% 18%; }
